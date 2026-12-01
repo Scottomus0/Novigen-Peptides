@@ -954,5 +954,31 @@
     "total": "246.00",
     "date": "2026-11-21T09:22:53.297Z",
     "savedAt": "2026-11-21T09:22:54.627Z"
+  },
+  {
+    "orderNum": "NVG-8222",
+    "name": "lisa legg ",
+    "email": "lisamarie24907@hotmail.co.uk",
+    "address": "192 Copnor Road, Portsmouth, PO3 5DA",
+    "items": [
+      {
+        "id": 1,
+        "img": "img-reta-20.png",
+        "name": "Retatrutide® 20mg",
+        "cat": "ret",
+        "emoji": "💉",
+        "price": 120,
+        "dose": "20mg pre-filled pen",
+        "description": "A triple GLP-1/GIP/Glucagon receptor agonist. Research chemical for scientific study only.",
+        "research": true,
+        "quantity": 1
+      }
+    ],
+    "subtotal": "120.00",
+    "discountCodes": [],
+    "discAmt": "0.00",
+    "total": "126.00",
+    "date": "2026-12-01T22:11:37.939Z",
+    "savedAt": "2026-12-01T22:11:38.707Z"
   }
 ]
