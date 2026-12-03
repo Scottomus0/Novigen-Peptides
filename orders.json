@@ -980,5 +980,31 @@
     "total": "126.00",
     "date": "2026-12-01T22:11:37.939Z",
     "savedAt": "2026-12-01T22:11:38.707Z"
+  },
+  {
+    "orderNum": "NVG-6753",
+    "name": "Karen Jolley",
+    "email": "jolleykaren20@hotmail.com",
+    "address": "20 Adrian rd, Bolton, BL1 3LG",
+    "items": [
+      {
+        "id": 2,
+        "img": "img-reta-40.png",
+        "name": "Retatrutide® 40mg",
+        "cat": "ret",
+        "emoji": "💉",
+        "price": 160,
+        "dose": "40mg pre-filled pen",
+        "description": "A triple GLP-1/GIP/Glucagon receptor agonist at higher concentration. Research chemical for scientific study only.",
+        "research": true,
+        "quantity": 2
+      }
+    ],
+    "subtotal": "320.00",
+    "discountCodes": [],
+    "discAmt": "0.00",
+    "total": "326.00",
+    "date": "2026-12-03T21:38:51.226Z",
+    "savedAt": "2026-12-03T21:38:52.026Z"
   }
 ]
