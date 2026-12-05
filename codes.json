@@ -5863,9 +5863,9 @@
   },
   "NVG-ZDUS-DDAW-EEB5": {
     "valid": true,
-    "scan_count": 0,
-    "first_scanned": null,
-    "last_scanned": null
+    "scan_count": 1,
+    "first_scanned": "2026-12-05T21:05:30.955Z",
+    "last_scanned": "2026-12-05T21:05:30.955Z"
   },
   "NVG-EW5F-WZYF-CS8Z": {
     "valid": true,
